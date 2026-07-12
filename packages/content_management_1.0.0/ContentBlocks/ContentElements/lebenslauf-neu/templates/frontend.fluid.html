@@ -1,0 +1,150 @@
+<section class="lp-resume" itemscope itemtype="https://schema.org/Person">
+  <div class="lp-resume-head">
+    <p class="lp-resume-kicker">Lebenslauf</p>
+
+    <h2 class="lp-resume-title">
+      <f:if condition="{data.header}">
+        <f:then>{data.header}</f:then>
+        <f:else>
+          <span itemprop="givenName">{data.vorname}</span>
+          <span itemprop="familyName">{data.nachname}</span>
+        </f:else>
+      </f:if>
+    </h2>
+
+    <p class="lp-resume-lead">
+      Pers&ouml;nliche Daten, Ausbildung und Kenntnisse kompakt im &Uuml;berblick.
+    </p>
+  </div>
+
+  <div class="lp-resume-grid">
+    <aside class="lp-resume-profile">
+      <f:if condition="{data.bild}">
+        <div class="lp-resume-image">
+          <f:for each="{data.bild}" as="image" iteration="iterator">
+            <f:if condition="{iterator.isFirst}">
+              <f:image
+                image="{image}"
+                alt="{data.vorname} {data.nachname}"
+                additionalAttributes="{itemprop: 'image'}"
+              />
+            </f:if>
+          </f:for>
+        </div>
+      </f:if>
+
+      <div class="lp-resume-profile-body">
+        <h3 itemprop="name">{data.vorname} {data.nachname}</h3>
+
+        <f:if condition="{data.berufsbezeichnung}">
+          <p class="lp-resume-role" itemprop="jobTitle">
+            {data.berufsbezeichnung}
+          </p>
+        </f:if>
+
+        <dl class="lp-resume-facts">
+          <f:if condition="{data.geburtsdatum}">
+            <div>
+              <dt>Geburtsdatum</dt>
+              <dd itemprop="birthDate">{data.geburtsdatum}</dd>
+            </div>
+          </f:if>
+
+          <f:if condition="{data.email}">
+            <div>
+              <dt>E-Mail</dt>
+              <dd>
+                <a href="mailto:{data.email}" itemprop="email">
+                  {data.email}
+                </a>
+              </dd>
+            </div>
+          </f:if>
+
+          <f:if condition="{data.telefon}">
+            <div>
+              <dt>Telefon</dt>
+              <dd itemprop="telephone">{data.telefon}</dd>
+            </div>
+          </f:if>
+
+          <div
+            class="lp-resume-address"
+            itemprop="address"
+            itemscope
+            itemtype="https://schema.org/PostalAddress"
+          >
+            <f:if condition="{data.strasse}">
+              <dt>Stra&szlig;e</dt>
+              <dd itemprop="streetAddress">{data.strasse}</dd>
+            </f:if>
+
+            <f:if condition="{data.plz}">
+              <dt>PLZ</dt>
+              <dd itemprop="postalCode">{data.plz}</dd>
+            </f:if>
+
+            <f:if condition="{data.ort}">
+              <dt>Ort</dt>
+              <dd itemprop="addressLocality">{data.ort}</dd>
+            </f:if>
+          </div>
+        </dl>
+      </div>
+    </aside>
+
+    <div class="lp-resume-content">
+      <f:if condition="{data.ausbildung}">
+        <article class="lp-resume-card">
+          <div class="lp-resume-card-top">
+            <span>01</span>
+            <h3>Ausbildung</h3>
+          </div>
+
+          <div class="lp-resume-text">
+            <f:format.nl2br>{data.ausbildung}</f:format.nl2br>
+          </div>
+        </article>
+      </f:if>
+
+      <f:if condition="{data.berufserfahrung}">
+        <article class="lp-resume-card">
+          <div class="lp-resume-card-top">
+            <span>02</span>
+            <h3>Berufserfahrung</h3>
+          </div>
+
+          <div class="lp-resume-text">
+            <f:format.nl2br>{data.berufserfahrung}</f:format.nl2br>
+          </div>
+        </article>
+      </f:if>
+
+      <f:if condition="{data.sprachen}">
+        <article class="lp-resume-card">
+          <div class="lp-resume-card-top">
+            <span>03</span>
+            <h3>Sprachen</h3>
+          </div>
+
+          <div class="lp-resume-text">
+            <f:format.nl2br>{data.sprachen}</f:format.nl2br>
+          </div>
+        </article>
+      </f:if>
+
+      <f:if condition="{data.kenntnisse}">
+        <article class="lp-resume-card">
+          <div class="lp-resume-card-top">
+            <span>04</span>
+            <h3>Weitere Kenntnisse</h3>
+          </div>
+
+          <div class="lp-resume-text">
+            <f:format.nl2br>{data.kenntnisse}</f:format.nl2br>
+          </div>
+        </article>
+      </f:if>
+    </div>
+  </div>
+</section>

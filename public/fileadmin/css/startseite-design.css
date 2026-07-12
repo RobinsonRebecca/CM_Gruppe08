@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap');
+:root {
+  --rr-cream: #F6F1E6;
+  --rr-ink: #1F2C3D;
+  --rr-gold: #B08D57;
+  --rr-gold-2: #8C6B3C;
+  --rr-green: #4C6B58;
+  --rr-line: #D8CDB4;
+}
+
+.body-bg {
+  background: var(--rr-cream);
+}
+
+body, p {
+  font-family: 'Inter', sans-serif;
+  color: var(--rr-ink);
+}
+
+.card-title {
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  color: var(--rr-ink);
+}
+
+.card {
+  border: 1px solid var(--rr-line);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.card .btn,
+.card a.btn {
+  background: var(--rr-ink);
+  color: #fff !important;
+  border-radius: 2px;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 20px;
+  border: none;
+}
+.card .btn:hover { background: var(--rr-green); }
+
+#page-header {
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--rr-line);
+}
+#page-footer {
+  background: var(--rr-ink);
+  color: var(--rr-cream);
+}
+#page-footer p,
+#page-footer a {
+  color: var(--rr-cream);
+}
+.card img {
+  height: 420px;
+  width: 100%;
+  object-fit: contain;
+  background: #FFFFFF;
+}

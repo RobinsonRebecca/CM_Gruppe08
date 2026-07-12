@@ -1,0 +1,108 @@
+name: team08/lebenslauf-neu
+typeName: team08_lebenslaufneu
+group: default
+prefixFields: true
+prefixType: full
+
+fields:
+  -
+    identifier: header
+    useExistingField: true
+    label: Überschrift
+
+  -
+    identifier: person_tab
+    type: Tab
+    label: Person
+
+  -
+    identifier: nachname
+    type: Text
+    label: Name
+    required: true
+
+  -
+    identifier: vorname
+    type: Text
+    label: Vorname
+    required: true
+
+  -
+    identifier: geburtsdatum
+    type: Text
+    label: Geburtsdatum
+
+  -
+    identifier: email
+    type: Text
+    label: E-Mail
+
+  -
+    identifier: telefon
+    type: Text
+    label: Telefon
+
+  -
+    identifier: straße
+    type: Text
+    label: Straße
+
+  -
+    identifier: plz
+    type: Text
+    label: PLZ
+
+  -
+    identifier: ort
+    type: Text
+    label: Ort
+
+  -
+    identifier: bild
+    type: File
+    label: Profilbild
+    minitems: 0
+    maxitems: 1
+    allowed: jpg,jpeg,png,gif,webp
+
+  -
+    identifier: beruf_tab
+    type: Tab
+    label: Berufserfahrung
+
+  -
+    identifier: berufsbezeichnung
+    type: Text
+    label: Berufsbezeichnung
+
+  -
+    identifier: berufserfahrung
+    type: Textarea
+    label: Berufserfahrung
+    description: Bisherige Stationen und Tätigkeiten
+
+  -
+    identifier: ausbildung_tab
+    type: Tab
+    label: Ausbildung
+
+  -
+    identifier: ausbildung
+    type: Textarea
+    label: Ausbildung
+    description: Schulische und akademische Ausbildung
+
+  -
+    identifier: kenntnisse_tab
+    type: Tab
+    label: Kenntnisse
+
+  -
+    identifier: sprachen
+    type: Textarea
+    label: Sprachen
+
+  -
+    identifier: kenntnisse
+    type: Textarea
+    label: Weitere Kenntnisse

@@ -1,0 +1,72 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:cb="http://typo3.org/ns/TYPO3/CMS/ContentBlocks/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<div class="lebenslauf" itemscope itemtype="https://schema.org/Person">
+    <f:if condition="{data.header}">
+        <h1>{data.header}</h1>
+    </f:if>
+    <div class="lebenslauf__person">
+        <f:if condition="{data.rebeccarobinson_lebenslauf_bild}">
+            <div class="lebenslauf__bild">
+                <f:for each="{data.rebeccarobinson_lebenslauf_bild}" as="file">
+                    <f:image image="{file}" alt="{data.rebeccarobinson_lebenslauf_vorname} {data.rebeccarobinson_lebenslauf_nachname}" width="200" />
+                </f:for>
+            </div>
+        </f:if>
+        <div class="lebenslauf__kontakt">
+            <h2>
+                <span itemprop="name">{data.rebeccarobinson_lebenslauf_vorname} {data.rebeccarobinson_lebenslauf_nachname}</span>
+            </h2>
+            <f:if condition="{data.rebeccarobinson_lebenslauf_berufsbezeichnung}">
+                <p><strong>Berufsbezeichnung:</strong> <span itemprop="jobTitle">{data.rebeccarobinson_lebenslauf_berufsbezeichnung}</span></p>
+            </f:if>
+            <f:if condition="{data.rebeccarobinson_lebenslauf_geburtsdatum}">
+                <p><strong>Geburtsdatum:</strong> <span itemprop="birthDate">{data.rebeccarobinson_lebenslauf_geburtsdatum}</span></p>
+            </f:if>
+            <f:if condition="{data.rebeccarobinson_lebenslauf_email}">
+                <p>
+                    <strong>E-Mail:</strong>
+                    <a href="mailto:{data.rebeccarobinson_lebenslauf_email}" itemprop="email">{data.rebeccarobinson_lebenslauf_email}</a>
+                </p>
+            </f:if>
+            <f:if condition="{data.rebeccarobinson_lebenslauf_telefon}">
+                <p><strong>Telefon:</strong> <span itemprop="telephone">{data.rebeccarobinson_lebenslauf_telefon}</span></p>
+            </f:if>
+        </div>
+    </div>
+    <f:if condition="{data.rebeccarobinson_lebenslauf_berufserfahrung}">
+        <div class="lebenslauf__section">
+            <h3>Berufserfahrung</h3>
+            <div itemprop="hasOccupation">
+                <f:format.nl2br>{data.rebeccarobinson_lebenslauf_berufserfahrung}</f:format.nl2br>
+            </div>
+        </div>
+    </f:if>
+    <f:if condition="{data.rebeccarobinson_lebenslauf_ausbildung}">
+        <div class="lebenslauf__section">
+            <h3>Ausbildung</h3>
+            <div itemprop="alumniOf">
+                <f:format.nl2br>{data.rebeccarobinson_lebenslauf_ausbildung}</f:format.nl2br>
+            </div>
+        </div>
+    </f:if>
+    <f:if condition="{data.rebeccarobinson_lebenslauf_sprachen}">
+        <div class="lebenslauf__section">
+            <h3>Sprachen</h3>
+            <div itemprop="knowsLanguage">
+                <f:format.nl2br>{data.rebeccarobinson_lebenslauf_sprachen}</f:format.nl2br>
+            </div>
+        </div>
+    </f:if>
+    <f:if condition="{data.rebeccarobinson_lebenslauf_kenntnisse}">
+        <div class="lebenslauf__section">
+            <h3>Weitere Kenntnisse</h3>
+            <div itemprop="knowsAbout">
+                <f:format.nl2br>{data.rebeccarobinson_lebenslauf_kenntnisse}</f:format.nl2br>
+            </div>
+        </div>
+    </f:if>
+</div>
+</html>
