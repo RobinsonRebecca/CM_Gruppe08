@@ -1,0 +1,26 @@
+base: 'https://team08.wi1cm.uni-trier.de/public'
+dependencies:
+  - bootstrap-package/full
+  - bootstrap-package/content-elements
+  - bootstrap-package/backend-layouts
+  - bootstrap-package/rte
+  - tpwd/ke_search
+  - in2code/powermail-main
+  - nitsan/ns-openstreetmap
+  - rebecca-robinson/lebenslauf
+  - uni-trier/content-management
+  - contentmanagement/content-blocks-bundle
+  - in2code/powermail-styling
+languages:
+  -
+    title: Deutsch
+    enabled: true
+    locale: de_DE.UTF-8
+    hreflang: de-DE
+    base: /
+    websiteTitle: ''
+    navigationTitle: Deutsch
+    flag: de
+    languageId: 0
+rootPageId: 1
+websiteTitle: ''

@@ -1,4 +1,14 @@
 .DS_Store
+<<<<<<< HEAD
 *.log
 node_modules/
 
+=======
+.idea
+nbproject
+/var/*
+!/var/labels
+/vendor
+/public/*
+!/public/.htaccess
+>>>>>>> master
